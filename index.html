@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal story, hospitality journey, and leadership values of Kesho Yadav.">
+  <title>Kesho Yadav | My Journey</title>
+  <style>
+    :root {
+      --navy:#18283d; --gold:#c5a36a; --cream:#f7f4ee;
+      --ink:#293443; --muted:#697586; --white:#fff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.75}
+    header{background:var(--navy);color:var(--white)}
+    nav{max-width:1080px;margin:auto;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .brand{font-family:Georgia,serif;letter-spacing:2px;font-size:1.1rem}
+    nav a{color:#f3eee5;text-decoration:none;margin-left:18px;font-size:.9rem}
+    nav a:hover{color:var(--gold)}
+    .hero{max-width:1080px;margin:auto;padding:76px 6% 90px;display:grid;grid-template-columns:1.5fr .7fr;gap:45px;align-items:center}
+    .eyebrow,.section-label{color:var(--gold);font-size:.76rem;text-transform:uppercase;letter-spacing:2.5px;font-weight:bold}
+    h1{font:clamp(2.8rem,6vw,4.8rem)/1.08 Georgia,serif;font-weight:normal;margin:14px 0 22px}
+    .hero p{color:#e2e6eb;font-size:1.08rem;max-width:670px}
+    .portrait-placeholder{border:1px solid var(--gold);padding:34px;text-align:center;background:#ffffff08}
+    .initials{width:115px;height:115px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;color:var(--gold);font:2.5rem Georgia,serif}
+    .portrait-placeholder strong{display:block;font:1.35rem Georgia,serif}
+    .portrait-placeholder small{color:#d8dfe7}
+    .btn{display:inline-block;margin-top:18px;border:1px solid var(--gold);padding:10px 20px;color:white;text-decoration:none;font-size:.9rem}
+    .btn:hover{background:var(--gold);color:var(--navy)}
+    main{max-width:1080px;margin:auto;padding:0 6%}
+    section{padding:68px 0}
+    h2{font:2.25rem Georgia,serif;color:var(--navy);font-weight:normal;margin:8px 0 18px}
+    .intro{max-width:850px;color:#4e5b6a;font-size:1.02rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .card{background:white;padding:24px;border-top:3px solid var(--gold);box-shadow:0 7px 25px #18283d0b}
+    .card h3{font:1.2rem Georgia,serif;color:var(--navy);margin:0 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .timeline{border-left:2px solid #d8c49e;margin:28px 0 0 8px;padding-left:26px}
+    .entry{position:relative;padding:0 0 25px}
+    .entry:before{content:"";position:absolute;left:-34px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--cream)}
+    .entry h3{margin:0;color:var(--navy);font-size:1.08rem}
+    .entry .where{color:#98763e;font-size:.9rem;font-weight:bold}
+    .entry p{margin:5px 0;color:var(--muted)}
+    .dark-section{background:var(--navy);color:white;margin:0 calc(50% - 50vw);padding:65px max(6%,calc((100vw - 1080px)/2))}
+    .dark-section h2{color:white}
+    .dark-section .intro{color:#dbe1e8}
+    .quote{font:italic 1.45rem/1.5 Georgia,serif;color:#f1dfbd;border-left:3px solid var(--gold);padding-left:22px;margin:28px 0}
+    .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .tags span{border:1px solid #c5a36a99;padding:7px 13px;color:#f2dfbd;font-size:.88rem}
+    .contact{background:#eee8dc;padding:28px;border-left:4px solid var(--gold);margin-top:22px}
+    footer{background:#101c2b;color:#cbd2da;text-align:center;padding:23px;font-size:.84rem}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px}.cards{grid-template-columns:1fr}nav{justify-content:center}nav a{margin:0 7px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand">KESHO YADAV</div>
+    <div>
+      <a href="#story">My Story</a><a href="#experience">Experience</a>
+      <a href="#learning">Learning</a><a href="#values">My Values</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Hospitality · People · Personal Growth</div>
+      <h1>Every experience<br>has a story.</h1>
+      <p>
+        Hello, and welcome. I am Kesho Yadav. Hospitality has been a big part
+        of my life for more than 16 years. I have learned from different
+        workplaces, different teams, and many people along the way. I am still
+        learning, still growing, and excited about what comes next.
+      </p>
+      <a class="btn" href="#story">Read My Story</a>
+    </div>
+    <div class="portrait-placeholder">
+      <div class="initials">KY</div>
+      <strong>Kesho Yadav</strong>
+      <small>Hospitality Professional · MBA Student</small>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="story">
+    <div class="section-label">A little about me</div>
+    <h2>My journey so far</h2>
+    <p class="intro">
+      I come from Kolkata, India, and my professional journey began with a
+      simple interest in hospitality and serving people. Over the years, I
+      have had the opportunity to work in hotels, restaurants, and corporate
+      food service operations. Every place taught me something different.
+      Some experiences taught me how to manage operations; others taught me
+      patience, teamwork, and the importance of listening.
+      <br><br>
+      Moving to the United States brought a new chapter in my life. I had to
+      adjust to a new country, a new work environment, and a different way of
+      doing things. Although I had already held management responsibilities
+      in India, I started again in a front-of-house training role. I see this
+      not as a step backward, but as an opportunity to learn, understand a
+      new culture, and prove myself through my work. I believe there is
+      something valuable to learn at every level.
+    </p>
+    <div class="cards">
+      <div class="card"><h3>People Matter</h3><p>For me, hospitality is about making guests feel welcome and helping team members feel respected and supported.</p></div>
+      <div class="card"><h3>Learn by Doing</h3><p>I do not believe learning stops after getting a job or reaching a position. Every shift and every challenge can teach us something.</p></div>
+      <div class="card"><h3>Keep Moving Forward</h3><p>My journey has had changes and challenges, but I try to stay positive, work hard, and keep improving one step at a time.</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-label">My professional path</div>
+    <h2>Places that helped shape me</h2>
+    <p class="intro">
+      These roles represent different stages of my career. I am grateful for
+      the opportunities, responsibilities, and people who helped me grow.
+    </p>
+    <div class="timeline">
+      <div class="entry">
+        <h3>Front of the House Trainer</h3>
+        <div class="where">Chipotle · Bellevue, Washington · Current role</div>
+        <p>Learning and contributing in the U.S. hospitality environment, supporting front-of-house training, guest service, and daily team operations.</p>
+      </div>
+      <div class="entry">
+        <h3>Operations Manager</h3>
+        <div class="where">Sodexo India · Microsoft, Bengaluru</div>
+        <p>Worked across two sites and a central kitchen, focusing on food projections, controlling wastage, and supporting corporate food service operations.</p>
+      </div>
+      <div class="entry">
+        <h3>General Manager</h3>
+        <div class="where">Microbrewery and Casual Dining Operations</div>
+        <p>Handled the responsibilities of leading restaurant operations, coordinating teams, and maintaining the guest experience.</p>
+      </div>
+      <div class="entry">
+        <h3>Assistant Food & Beverage Manager</h3>
+        <div class="where">The Park Hotel · New Delhi</div>
+        <p>Built further experience in hotel food and beverage operations, service standards, and team coordination.</p>
+      </div>
+      <div class="entry">
+        <h3>Earlier Hospitality Experience</h3>
+        <div class="where">ITC Hotel · Kolkata | Java Green</div>
+        <p>These early roles gave me a foundation in guest service, beverage operations, discipline, and the day-to-day realities of hospitality.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <div class="section-label">Education and growth</div>
+    <h2>There is always more to learn</h2>
+    <p class="intro">
+      Along with my professional experience, I am pursuing an MBA at Oikos
+      University in California. Going back to study while continuing my
+      professional journey has helped me look at business from a wider
+      perspective. I am interested in how leadership, business strategy,
+      technology, and artificial intelligence can make hospitality
+      operations better.
+      <br><br>
+      I want to connect what I learn in the classroom with what I experience
+      at work. My goal is not simply to earn a degree, but to become a more
+      thoughtful professional and a better leader.
+    </p>
+  </section>
+
+  <section class="dark-section" id="values">
+    <div class="section-label">What I believe</div>
+    <h2>My idea of leadership</h2>
+    <p class="intro">
+      I have always believed that intelligence, strength, and problem-solving
+      are important qualities in a leader. But with experience, I have come
+      to understand that these qualities are not enough without humanity.
+      A good leader should listen, show empathy, take responsibility, and
+      treat people with dignity.
+    </p>
+    <div class="quote">
+      "I want to grow in my career, but I also want to help the people around
+      me grow."
+    </div>
+    <p class="intro">
+      My faith reminds me to stay grounded, be thankful, and keep going during
+      difficult times. I do not claim to have all the answers. I make
+      mistakes, learn from them, and try to become better. I believe success
+      has more meaning when we use our experience to encourage and support
+      others.
+    </p>
+    <div class="tags">
+      <span>Faith</span><span>Integrity</span><span>Empathy</span>
+      <span>Teamwork</span><span>Humility</span><span>Continuous Learning</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-label">Stay connected</div>
+    <h2>Thank you for taking the time</h2>
+    <p class="intro">
+      Thank you for visiting my website and learning a little about my story.
+      I enjoy connecting with people who are passionate about hospitality,
+      leadership, learning, and helping others. I look forward to the
+      opportunities and lessons still ahead.
+    </p>
+    <div class="contact">
+      <strong>Kesho Yadav</strong><br>
+      Hospitality Operations · Team Development · Lifelong Learning<br><br>
+      <em>Before publishing, add your preferred professional email address
+      and LinkedIn profile here if you want visitors to contact you.</em>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Kesho Yadav · My Personal Website · Created with AI-assisted HTML</footer>
+</body>
+</html>
